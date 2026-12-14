@@ -1,0 +1,20 @@
+<Solution>
+  <Folder Name="/docs/" />
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="Skillora.API/Skillora.API.csproj" Id="85e33438-f742-4aa0-9a48-ab5d5f7022fe" />
+    <Project Path="Skillora.Application/Skillora.Application.csproj" Id="6a6e0075-d279-4949-9420-05f309789c03" />
+    <Project Path="Skillora.Domain/Skillora.Domain.csproj" Id="776c6989-4440-456c-b9a1-1062b7610af1" />
+    <Project Path="Skillora.Infrastructure/Skillora.Infrastructure.csproj" Id="0d5f88c9-7377-4a25-82e6-08fb847f6d7f" />
+    <Project Path="Skillora.Web/Skillora.Web.csproj" Id="ef121d13-cd1e-47a0-9c5d-9555e84d6fb1" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="Skillora.Application.UnitTests/Skillora.Application.UnitTests.csproj" Id="e3e7e9ff-7ea6-4c4f-9136-a53c55fb23ed" />
+    <Project Path="Skillora.ArchitectureTests/Skillora.ArchitectureTests.csproj" Id="04d17eb9-15d4-45ef-9070-c5fad680d198" />
+    <Project Path="Skillora.Domain.UnitTests/Skillora.Domain.UnitTests.csproj" Id="8dc6590b-553e-4033-b1be-7eb11bd725ac" />
+    <Project Path="Skillora.Infrastructure.IntegrationTests/Skillora.Infrastructure.IntegrationTests.csproj" Id="04b43fb4-bd1a-4151-94a7-a62a5a8644c2" />
+  </Folder>
+</Solution>
