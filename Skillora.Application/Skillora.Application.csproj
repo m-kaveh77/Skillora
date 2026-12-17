@@ -6,4 +6,22 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\Skillora.Domain\Skillora.Domain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Common\Interfaces\" />
+    <Folder Include="Common\Exceptions\" />
+    <Folder Include="Features\Coursers\Commands\DeleteCourse\" />
+    <Folder Include="Features\Coursers\Commands\PublishCourse\" />
+    <Folder Include="Features\Coursers\Commands\UpdateCourse\" />
+    <Folder Include="Features\Coursers\DTOs\" />
+    <Folder Include="Features\Coursers\Queries\GetCourses\" />
+    <Folder Include="Features\Coursers\Queries\GetCourseDetails\" />
+    <Folder Include="Features\Users\Commands\" />
+    <Folder Include="Features\Users\DTOs\" />
+    <Folder Include="Features\Users\Queries\" />
+  </ItemGroup>
+
 </Project>
