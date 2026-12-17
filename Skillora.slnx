@@ -12,9 +12,9 @@
     <Project Path="Skillora.Web/Skillora.Web.csproj" Id="ef121d13-cd1e-47a0-9c5d-9555e84d6fb1" />
   </Folder>
   <Folder Name="/tests/">
-    <Project Path="Skillora.Application.UnitTests/Skillora.Application.UnitTests.csproj" Id="e3e7e9ff-7ea6-4c4f-9136-a53c55fb23ed" />
-    <Project Path="Skillora.ArchitectureTests/Skillora.ArchitectureTests.csproj" Id="04d17eb9-15d4-45ef-9070-c5fad680d198" />
-    <Project Path="Skillora.Domain.UnitTests/Skillora.Domain.UnitTests.csproj" Id="8dc6590b-553e-4033-b1be-7eb11bd725ac" />
-    <Project Path="Skillora.Infrastructure.IntegrationTests/Skillora.Infrastructure.IntegrationTests.csproj" Id="04b43fb4-bd1a-4151-94a7-a62a5a8644c2" />
+    <Project Path="Skillora.Application.UnitTests/Skillora.Application.UnitTests.csproj" />
+    <Project Path="Skillora.ArchitectureTests/Skillora.ArchitectureTests.csproj" />
+    <Project Path="Skillora.Domain.UnitTests/Skillora.Domain.UnitTests.csproj" />
+    <Project Path="Skillora.Infrastructure.IntegrationTests/Skillora.Infrastructure.IntegrationTests.csproj" />
   </Folder>
 </Solution>

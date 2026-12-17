@@ -6,4 +6,18 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\Skillora.Application\Skillora.Application.csproj" />
+    <ProjectReference Include="..\Skillora.Infrastructure\Skillora.Infrastructure.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Areas\Admin\Pages\Courses\" />
+    <Folder Include="Areas\Admin\Pages\Users\" />
+    <Folder Include="Areas\Admin\Pages\Shared\" />
+    <Folder Include="Areas\Teacher\Pages\Shared\" />
+    <Folder Include="Areas\Student\Pages\Shared\" />
+    <Folder Include="Extensions\" />
+  </ItemGroup>
+
 </Project>
