@@ -1,10 +1,10 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿
+namespace Skillora.Domain.Exceptions;
 
-namespace Skillora.Domain.Exceptions
+public class DomainException : Exception
 {
-    internal class DomainException
+    public DomainException(string message)
+        : base(message)
     {
     }
 }

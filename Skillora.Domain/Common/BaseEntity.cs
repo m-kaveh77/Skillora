@@ -1,7 +1,12 @@
-﻿namespace Skillora.Domain.Common
+﻿
+namespace Skillora.Domain.Common;
+
+public abstract class BaseEntity
 {
-    public abstract class BaseEntity
+    protected BaseEntity()
     {
-        public int Id { get; protected set; }
+        Id = Guid.NewGuid();
     }
+
+    public Guid Id { get; private set; }
 }

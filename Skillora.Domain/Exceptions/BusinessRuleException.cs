@@ -1,10 +1,10 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿
+namespace Skillora.Domain.Exceptions;
 
-namespace Skillora.Domain.Exceptions
+public class BusinessRuleException : DomainException
 {
-    internal class BusinessRuleException
+    public BusinessRuleException(string message)
+        : base(message)
     {
     }
 }

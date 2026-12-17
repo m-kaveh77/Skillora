@@ -1,10 +1,7 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿
+namespace Skillora.Domain.Common;
 
-namespace Skillora.Domain.Common
+public interface IDomainEvent
 {
-    internal class IDomainEvent
-    {
-    }
+    DateTimeOffset OccurredAtUtc { get; }
 }

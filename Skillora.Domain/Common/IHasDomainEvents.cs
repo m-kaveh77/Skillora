@@ -1,10 +1,9 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿
+namespace Skillora.Domain.Common;
 
-namespace Skillora.Domain.Common
+public interface IHasDomainEvents
 {
-    internal class IHasDomainEvents
-    {
-    }
+    IReadOnlyCollection<IDomainEvent> DomainEvents { get; }
+
+    void ClearDomainEvents();
 }
