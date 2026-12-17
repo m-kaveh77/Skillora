@@ -1,8 +1,13 @@
-﻿namespace Skillora.Domain.Common
+﻿
+namespace Skillora.Domain.Common;
+
+public abstract class AuditableEntity : AggregateRoot
 {
-    public abstract class AuditableEntity : BaseEntity
-    {
-        public DateTime CreatedAt { get; set; }
-        public DateTime? UpdatedAt { get; set; }
-    }
+    public DateTimeOffset CreatedAtUtc { get; protected set; }
+
+    public Guid? CreatedByUserId { get; protected set; }
+
+    public DateTimeOffset? UpdatedAtUtc { get; protected set; }
+
+    public Guid? UpdatedByUserId { get; protected set; }
 }
